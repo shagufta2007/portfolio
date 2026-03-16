@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #0B3D91;
+  --color-accent: #FF7F50;
+  --color-bg-light: #F5F5F5;
+  --color-bg-dark: #050a1a;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-light text-slate-900 transition-colors duration-300;
+  }
+  .dark body {
+    @apply bg-bg-dark text-slate-50;
+  }
+}
+
